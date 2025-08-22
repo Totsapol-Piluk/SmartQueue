@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0W8rMH0xK44=",
+  "success": true,
+  "projectFilePath": "F:\\Project\\Learn\\SmartQueue\\SmartQueue\\SmartQueue.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\totsapol.p\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\totsapol.p\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\totsapol.p\\.nuget\\packages\\scalar.aspnetcore\\2.6.9\\scalar.aspnetcore.2.6.9.nupkg.sha512"
+  ],
+  "logs": []
+}
